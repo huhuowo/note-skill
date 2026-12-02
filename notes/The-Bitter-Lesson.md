@@ -3,7 +3,7 @@
 - **作者**：Rich Sutton（理查德·萨顿，强化学习之父、2024 年图灵奖得主）
 - **原文发布**：2019 年 3 月 13 日
 - **一手出处**：[incompleteideas.net/IncIdeas/BitterLesson.html](http://www.incompleteideas.net/IncIdeas/BitterLesson.html)（2026-12-01 实抓核验，共 8 个自然段）
-- **关联主条目**：[Information-AI#45. 《苦涩的教训》（The Bitter Lesson，Rich Sutton 2019）](AI.md) · [Information-Econ#23. 交易成本（Transaction Cost）与科斯企业边界](Econ.md) · Thinking pulse#35. AI 时代「生产成本趋零 × 交易成本暴涨」：适配器、保险丝与三重交集
+- **关联主条目**：[Information-AI#45. 《苦涩的教训》（The Bitter Lesson，Rich Sutton 2019）](AI.md) · [Information-Econ#23. 交易成本（Transaction Cost）与科斯企业边界](Econ.md) · [Thinking pulse#35. AI 时代「生产成本趋零 × 交易成本暴涨」：适配器、保险丝与三重交集](Thinking.md)
 
 ---
 
