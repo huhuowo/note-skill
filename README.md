@@ -1,20 +1,22 @@
-# Study Notes
+# Note & Skill
 
-纯粹的个人日常学习笔记、概念整理与碎片思考积累（经本地白名单脚本脱敏后自动同步自 Obsidian）。
+个人日常学习笔记、概念整理、实战沉淀的脱敏版 Agent Skills，以及后续轻量作品集索引（学习笔记经本地白名单脚本每日自动脱敏同步自 Obsidian；Agent Skills 每周日定期脱敏发布更新）。
 
-欢迎路过观看、批评指正与理性交流——如果你在某条笔记里发现事实错误、逻辑漏洞或更好的参考资料，非常欢迎直接提 Issue 留言讨论。
+欢迎路过观看、批评指正与理性交流——如果你在某条笔记或 Skill 里发现事实错误、逻辑漏洞或更好的参考资料，非常欢迎直接提 Issue 留言讨论。
 
 ## 记录偏好与同步说明
 
 - **记录偏好**：更偏向把平时遇到的陌生概念、底层原理、易混辨析和真实思考脉络按问题记下来（追求讲透直觉、留出处与辨析边界），不做大而全的教材搬运或词条堆砌；部分条目保留了当时的提问语境与阶段性反思，后续会随理解加深持续迭代。
-- **同步机制**：本仓库由本地定时脚本每日自动运行，**仅读取显式白名单内的公开学习笔记并做单向脱敏导出**（非白名单文件不在同步范围内）；每次同步前均先在内存中完成全量脱敏与敏感信息门禁校验，任一规则命中或配置缺失即中止本次写入与推送，有更新才自动提交，并非人工实时维护。
+- **同步机制**：
+  - **学习笔记**：由本地定时脚本每日自动运行，**仅读取显式白名单内的公开学习笔记并做单向脱敏导出**（非白名单文件不在同步范围内）；每次同步前均先在内存中完成全量脱敏与敏感信息门禁校验，任一规则命中或配置缺失即中止本次写入与推送。
+  - **Agent Skills**：每周日定期同步更新脱敏公开发布版（带 `YYYY-MM-DD` 发布日期标号），已剥离本地私有路径与内部协作信息。
 
-## 目录
+## 笔记目录
 
 | 主题 | 文件 | 条目数 |
 | --- | --- | --- |
-| [AI 与大模型概念笔记](notes/AI.md) | `notes/AI.md` | 47 条 |
-| [计算机与网络安全概念笔记](notes/Tech.md) | `notes/Tech.md` | 47 条 |
+| [AI 与大模型概念笔记](notes/AI.md) | `notes/AI.md` | 48 条 |
+| [计算机与网络安全概念笔记](notes/Tech.md) | `notes/Tech.md` | 48 条 |
 | [思维、逻辑与认知笔记](notes/Mind.md) | `notes/Mind.md` | 31 条 |
 | [哲学、历史与社科笔记](notes/Soc.md) | `notes/Soc.md` | 25 条 |
 | [经济、商业与行业观察笔记](notes/Econ.md) | `notes/Econ.md` | 29 条 |
@@ -22,6 +24,21 @@
 | [综合杂项笔记](notes/Oth.md) | `notes/Oth.md` | 18 条 |
 | [《苦涩的教训》原文翻译与解析](notes/The-Bitter-Lesson.md) | `notes/The-Bitter-Lesson.md` | 8 条 |
 | [日常思考与随感摘录](notes/Thinking.md) | `notes/Thinking.md` | 36 条 |
+
+## Agent Skills（脱敏公开发布版 · `2026-12-03`）
+
+- **当前发布版本**：`2026-12-03`（详见 [skills/README.md](skills/README.md)）
+- **更新节奏**：与每周日例行复盘绑定，**每周日定期同步更新脱敏版 Agent Skills**，每次更新均标注发布日期；仅导出公开白名单 Skill 并经本地隐私门禁零泄漏校验后发布。
+
+| Skill | 入口文件 | 说明 |
+| --- | --- | --- |
+| [AI Code Animation（AI 代码驱动动画与动态图形）](skills/ai-code-animation/SKILL.md) | `skills/ai-code-animation/SKILL.md` | WebGL2 / Canvas / HyperFrames / Remotion / Manim 实战总纲、分切片增量 SOP、审片四招、省额度铁律与 5 本按需分册 |
+| [Anti-Defensive Coding（反 AI 过度防御性编程）](skills/anti-defensive-coding/SKILL.md) | `skills/anti-defensive-coding/SKILL.md` | 消除静默 try-catch 吞错、过度兜底掩盖契约 Bug、假通过测试与内部冗余判空的通用编程守则 |
+| [Web Motion Aesthetics（网页前端视觉与动效美学）](skills/web-motion-aesthetics/SKILL.md) | `skills/web-motion-aesthetics/SKILL.md` | 60fps 渲染管线红线、反默认蓝紫罐头审美、零构建原生 HTML/CSS/SVG/Canvas/Shader 配方与高星开源素材目录 |
+
+## 作品集索引（Showcase）
+
+> 轻量索引区：仅收录已完结或可公开预览的代表性作品卡片与外部链接（大体积视频与独立工程代码托管于各自仓库或 Release，不直接堆入本仓库）。后续随项目结项陆续补录。
 
 ---
 
