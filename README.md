@@ -14,7 +14,7 @@
 | 主题 | 文件 | 条目数 |
 | --- | --- | --- |
 | [AI 与大模型概念笔记](notes/AI.md) | `notes/AI.md` | 47 条 |
-| [计算机与网络安全概念笔记](notes/Tech.md) | `notes/Tech.md` | 46 条 |
+| [计算机与网络安全概念笔记](notes/Tech.md) | `notes/Tech.md` | 47 条 |
 | [思维、逻辑与认知笔记](notes/Mind.md) | `notes/Mind.md` | 31 条 |
 | [哲学、历史与社科笔记](notes/Soc.md) | `notes/Soc.md` | 25 条 |
 | [经济、商业与行业观察笔记](notes/Econ.md) | `notes/Econ.md` | 29 条 |

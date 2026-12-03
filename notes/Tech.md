@@ -48,6 +48,7 @@
 - [44. 裸域（Apex Domain / Naked Domain）与 www 子域名](#44-裸域apex-domain--naked-domain与-www-子域名)
 - [45. 基线（Baseline）](#45-基线baseline)
 - [46. 回归测试（Regression Testing）](#46-回归测试regression-testing)
+- [47. CLI 与 API 调用（命令行接口与应用程序编程接口）](#47-cli-与-api-调用命令行接口与应用程序编程接口)
 ## 1. 灰度测试
 
 灰度测试（Gray Testing），也称灰度发布或金丝雀发布（Canary Release），是一种在软件产品正式发布前，选择特定人群试用，并逐步扩大试用范围，以便及时发现问题并修正的渐进式发布策略。
@@ -1034,3 +1035,13 @@ SFM（Source Filmmaker）：一种常见的 CGI 制作工具，很多网络上�
 软件修改后，再运行覆盖既有行为的测试，检查原先正常的功能是否因改动而退化。修复一个缺陷后验证该缺陷已消除，是确认修复；再检查其他既有功能，是回归测试。
 
 圆桌例子：运行版和发布副本各跑同一套 9 组测试，两边均为 9/9。它说明被覆盖的检查通过。623 毫秒来自另一次 Edge 自动化冷启动测量。
+
+## 47. CLI 与 API 调用（命令行接口与应用程序编程接口）
+
+**本义**　CLI（Command-Line Interface）是软件提供的命令行接口。通过命令和参数发起操作，通常从终端输出获取结果，脚本还可读取进程的退出码。API（Application Programming Interface）是软件为程序规定的调用接口，约定可调用的操作、输入和返回结果。
+
+**语境**　对比工具的「CLI 调用」和「API 调用」时，前者通常指运行命令行工具，后者通常指直接按服务提供的接口发请求。以共用的 Anki 工具为例，在工具目录运行 `node anki-cli.mjs decks`，把 `decks` 命令交给脚本。脚本随后向 AnkiConnect 默认的本机地址 `http://127.0.0.1:8765` 发送 HTTP POST，请求的 `action` 是 `deckNamesAndIds`，再把返回结果整理成牌组列表。这是同一次操作中的两层调用。
+
+**易混点**　CLI 可以由人操作，也可以由脚本自动运行。API 可以是网络服务的 HTTP 接口，也可以是本地库提供的接口，例如 C++ 的 `std::sort`。在终端运行 `curl` 请求服务时，终端这一层调用的是 curl 的 CLI，curl 调用的是服务的 HTTP API。
+
+**关联**　[14. cURL（curl）与“curl 实测”](#14-curlcurl与curl-实测) · [15. HTTP 状态码（重点：401、402 与常见 4xx）](#15-http-状态码重点401402-与常见-4xx)
